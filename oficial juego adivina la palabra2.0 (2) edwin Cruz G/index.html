@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adivina la Palabra construida con HTML, CSS y JavaScript">
+    <meta name="keywords" content="juego de Adivina la Palabra (el Ahorcado) html css javascript ">
+    <meta name="author" content="">
+    <title>Adivina la Palabra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-container">
+        <h1>Ahorcado: Adivina la Palabra</h1>
+
+        <!-- ✅ Botón reinicio movido arriba -->
+        <div class="controls">
+            <label for="dificultad">Dificultad:</label>
+            <select id="dificultad">
+                <option value="facil">Fácil (8 Intentos)</option>
+                <option value="normal" selected>Normal (6 Intentos)</option>
+                <option value="dificil">Difícil (4 Intentos)</option>
+            </select>
+
+            <button id="startBtn">Iniciar Juego</button>
+            <button id="resetBtn" disabled>Reiniciar</button>
+        </div>
+
+        <!-- Mensajes -->
+        <p id="mensaje"></p>
+
+        <!-- Pista y Temporizador -->
+        <p id="pistaDisplay" class="texto-pista">Pista: ---</p>
+        <p id="temporizador">Tiempo restante: <span id="contadorTiempo">--</span>s</p>
+
+        <!-- Canvas de Dibujo -->
+        <canvas id="canvasJuego"></canvas>
+
+        <!-- Contenedor del Teclado Virtual -->
+        <div id="contenedorTeclado" class="hidden"></div>
+    </div>  
+
+    <script src="game.js"></script>
+</body>
+</html>
